@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Bunn Café | Order Online</title>
+	<link rel="stylesheet" type="text/css" href="style.css" />
+	<script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+	<noscript>Please turn on JavaScript to use this website.</noscript>
+
+	<!-- header -->
+	<div id="header">
+		<a href="index.html"><img src="images/logo.png" alt="Bunn Café logo" width="80" height="80" /></a>
+		<h1>Bunn Café</h1>
+		<p>Saudi coffee and specialty coffee in Riyadh</p>
+	</div>
+
+	<!-- navigation menu -->
+	<div id="navbar">
+		<a href="index.html">Home</a>
+		<a href="menu.html">Menu</a>
+		<a href="order.html" class="active">Order Online</a>
+		<a href="about.html">About Us</a>
+		<a href="contact.html">Contact Us</a>
+	</div>
+	<div class="sadu"></div>
+
+	<!-- page title -->
+	<div class="banner">
+		<h2>Order Online</h2>
+		<p>Order your coffee and pick it up from the café.</p>
+	</div>
+
+	<div class="content">
+
+		<h2>How to Order</h2>
+		<ol>
+			<li>Write your name and phone number.</li>
+			<li>Choose your drink, size, quantity, extra and dessert.</li>
+			<li>Press <b>Calculate Total</b> to see the price, then press <b>Place Order</b>.</li>
+		</ol>
+
+		<!-- order form -->
+		<form action="order.html" method="get">
+			<h3>Your Information</h3>
+			<p>
+				<label>Full name:<br />
+				<input type="text" id="name" name="name" size="35" maxlength="40" /></label>
+			</p>
+			<p>
+				<label>Phone number:<br />
+				<input type="text" id="phone" name="phone" size="35" maxlength="10" /></label>
+			</p>
+
+			<h3>Your Drink</h3>
+			<p>
+				<label>Drink:<br />
+				<select id="drink" name="drink">
+					<option>Choose a drink</option>
+					<option>Saudi Coffee</option>
+					<option>Espresso</option>
+					<option>Cappuccino</option>
+					<option>Spanish Latte</option>
+					<option>Pour-over V60</option>
+					<option>Karak Tea</option>
+					<option>Iced Latte</option>
+					<option>Cold Brew</option>
+					<option>Mint Lemonade</option>
+				</select></label>
+			</p>
+			<p>
+				<label>Size:<br />
+				<select id="size" name="size">
+					<option>Small</option>
+					<option>Large</option>
+				</select></label>
+				<span class="note">(Large is 3 SR more)</span>
+			</p>
+			<p>
+				<label>Quantity:<br />
+				<select id="quantity" name="quantity">
+					<option>1</option>
+					<option>2</option>
+					<option>3</option>
+					<option>4</option>
+					<option>5</option>
+				</select></label>
+			</p>
+			<p>
+				<label>Extra:<br />
+				<select id="extra" name="extra">
+					<option>No extra</option>
+					<option>Extra shot</option>
+					<option>Oat milk</option>
+					<option>Vanilla syrup</option>
+				</select></label>
+				<span class="note">(Extra shot 3 SR, Oat milk 4 SR, Vanilla syrup 2 SR)</span>
+			</p>
+
+			<h3>Dessert</h3>
+			<p>
+				<label>Dessert:<br />
+				<select id="dessert" name="dessert">
+					<option>No dessert</option>
+					<option>Date Cake</option>
+					<option>Butter Croissant</option>
+					<option>Kunafa Cheesecake</option>
+					<option>Luqaimat</option>
+				</select></label>
+			</p>
+
+			<h3>Pick Up</h3>
+			<p>
+				<label>Ready in:<br />
+				<select id="time" name="time">
+					<option>15 minutes</option>
+					<option>30 minutes</option>
+					<option>1 hour</option>
+				</select></label>
+			</p>
+			<p>
+				<label>Notes:<br />
+				<textarea id="notes" name="notes" rows="3" cols="40"></textarea></label>
+			</p>
+
+			<input type="button" value="Calculate Total" onclick="calculateTotal()" />
+			<input type="button" value="Place Order" onclick="placeOrder()" />
+			<input type="reset" value="Clear" />
+		</form>
+
+		<!-- JavaScript writes the summary and the message here -->
+		<div id="summary"></div>
+		<div id="orderMessage"></div>
+	</div>
+
+	<!-- footer -->
+	<div class="sadu"></div>
+	<div id="footer">
+		<p>Bunn Café - Olaya Street, Riyadh - Phone: 011 234 5678</p>
+		<p>Follow us on <a href="https://www.instagram.com/" target="_blank">Instagram</a></p>
+		<p>CIS 201 Project - Abdullah Alhammad - 202420167</p>
+	</div>
+</body>
+</html>

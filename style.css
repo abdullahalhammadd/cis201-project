@@ -1,0 +1,377 @@
+
+
+
+* {
+	margin: 0px;
+	padding: 0px;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	line-height: 1.6;
+	color: #3a2a20;
+	background-color: #faf6f0;
+}
+
+h1, h2, h3 {
+	font-family: Georgia, "Times New Roman", serif;
+	color: #2b1a12;
+}
+
+h2 {
+	font-size: 2em;
+	margin-top: 30px;
+	margin-bottom: 15px;
+}
+
+h3 {
+	font-size: 1.4em;
+	margin-top: 15px;
+	margin-bottom: 10px;
+}
+
+p {
+	margin-bottom: 12px;
+}
+
+h2 + p {
+	font-size: 1.1em;
+	color: #7a6656;
+}
+
+ul, ol {
+	margin-left: 30px;
+	margin-bottom: 15px;
+}
+
+li {
+	margin-bottom: 5px;
+}
+
+hr {
+	border: 0px;
+	border-top: 1px solid #e2d3bf;
+	margin-top: 30px;
+}
+
+a:link {
+	color: #b5563a;
+}
+
+a:visited {
+	color: #8a4430;
+}
+
+a:hover {
+	color: #c98a2b;
+}
+
+
+
+#header {
+	background-color: #f6efe6;
+	text-align: center;
+	padding: 20px;
+}
+
+#header h1 {
+	font: bold 2.6rem Georgia, "Times New Roman", serif;
+	letter-spacing: 2px;
+}
+
+#header p {
+	font-variant: small-caps;
+	font-size: 1.1em;
+	color: #5a3825;
+	margin-bottom: 0px;
+}
+
+
+
+#navbar {
+	background-color: #2b1a12;
+	text-align: center;
+	padding: 15px;
+}
+
+#navbar a {
+	color: white;
+	text-decoration: none;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	font-weight: bold;
+	font-size: 0.9em;
+	padding: 15px 20px;
+}
+
+#navbar a:hover {
+	background-color: #5a3825;
+}
+
+/* the page that is open now */
+#navbar a.active {
+	background-color: #c98a2b;
+	color: #2b1a12;
+}
+
+/* Al Sadu pattern line (the picture repeats only from left to right) */
+.sadu {
+	height: 24px;
+	background-image: url("images/sadu-pattern.png");
+	background-repeat: repeat-x;
+}
+
+
+
+.content {
+	margin-left: 10%;
+	margin-right: 10%;
+	padding-top: 10px;
+	padding-bottom: 40px;
+}
+
+.center {
+	text-align: center;
+}
+
+
+#welcome {
+	background-color: #22140d;
+	background-image: url("images/hero.jpg");
+	background-repeat: no-repeat;
+	background-position: right bottom;
+	color: white;
+	height: 420px;
+	padding: 60px 6%;
+}
+
+#welcome h2 {
+	color: white;
+	font-size: 3em;
+	line-height: 1.2;
+	width: 45%;
+	text-shadow: 2px 3px 5px black;
+	margin-top: 20px;
+}
+
+#welcome p {
+	width: 40%;
+	font-size: 1.2em;
+	color: #eadccb;
+}
+
+
+
+.banner {
+	background-color: #3a2418;
+	background-image: url("images/beans-pattern.png");
+	background-repeat: repeat;
+	background-attachment: fixed;
+	text-align: center;
+	padding: 40px;
+}
+
+.banner h2 {
+	color: white;
+	font-size: 2.5em;
+	margin: 0px;
+}
+
+.banner p {
+	color: #e3cfb4;
+	font-size: 1.1em;
+	margin: 0px;
+}
+
+
+button, input[type="button"], input[type="reset"] {
+	background-color: #c98a2b;
+	color: white;
+	font-size: 16px;
+	font-weight: bold;
+	border: 2px solid #c98a2b;
+	padding: 10px 20px;
+	margin-top: 10px;
+	margin-right: 8px;
+}
+
+button:hover, input[type="button"]:hover {
+	background-color: #b5563a;
+	border-color: #b5563a;
+}
+
+input[type="reset"] {
+	background-color: white;
+	color: #5a3825;
+	border-color: #cbb79e;
+}
+
+
+/* the order summary */
+#summary {
+	margin-top: 25px;
+}
+
+.box {
+	background-color: #fffaf2;
+	border: 2px dashed #c98a2b;
+	padding: 20px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+
+
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	background-color: white;
+	margin-bottom: 30px;
+}
+
+caption {
+	font: bold 1.4em Georgia, "Times New Roman", serif;
+	color: #2b1a12;
+	text-align: left;
+	padding: 0px 0px 10px 5px;
+}
+
+th {
+	background-color: #2b1a12;
+	color: white;
+	padding: 10px;
+	border: 1px solid #2b1a12;
+}
+
+td {
+	padding: 10px;
+	border-bottom: 1px dotted #c9b8a3;
+}
+
+tbody tr:hover {
+	background-color: rgba(201, 138, 43, 0.15);
+}
+
+tfoot td {
+	font-style: italic;
+	font-size: 0.9em;
+	color: #7a6656;
+}
+
+td.price {
+	text-align: center;
+	font-weight: bold;
+}
+
+
+td[rowspan] {
+	text-align: center;
+	border-left: 1px solid #e2d3bf;
+}
+
+
+table.features {
+	background-color: #faf6f0;
+}
+
+table.features td {
+	width: 33%;
+	text-align: center;
+	padding: 15px;
+	border: 0px;
+}
+
+table.features p {
+	font-size: 0.95em;
+	color: rgb(106, 86, 70);
+}
+
+
+ul.square {
+	list-style-type: square;
+}
+
+ol.steps {
+	list-style-type: decimal-leading-zero;
+}
+
+dt {
+	font-weight: bold;
+	color: #b5563a;
+}
+
+dd {
+	margin-left: 20px;
+	margin-bottom: 10px;
+}
+
+
+#story p {
+	text-align: justify;
+}
+
+blockquote {
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1.3em;
+	font-style: italic;
+	color: #5a3825;
+	background-color: #fffaf2;
+	border-left: 5px solid #c98a2b;
+	padding: 15px 25px;
+	margin-top: 25px;
+	margin-bottom: 25px;
+}
+
+cite {
+	font-style: normal;
+	font-variant: small-caps;
+	font-size: 0.8em;
+	color: #b5563a;
+}
+
+
+form p {
+	margin-bottom: 15px;
+}
+
+label {
+	font-weight: bold;
+}
+
+input[type="text"], select, textarea {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	padding: 6px;
+	border: 1px solid #a0846a;
+	background-color: #fffdf9;
+}
+
+
+input[type="text"]:focus, textarea:focus {
+	background-color: #fff3d9;
+	border-color: #c98a2b;
+}
+
+.note {
+	font-size: 0.9em;
+	color: #7a6656;
+}
+
+
+
+#footer {
+	background-color: #1d110b;
+	color: #d9c8b2;
+	text-align: center;
+	padding: 25px;
+	font-size: 0.9em;
+}
+
+#footer > p {
+	margin-bottom: 5px;
+}
+
+#footer a {
+	color: #c98a2b;
+}

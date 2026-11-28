@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Bunn Café | Contact Us</title>
+	<link rel="stylesheet" type="text/css" href="style.css" />
+	<script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+	<noscript>Please turn on JavaScript to use this website.</noscript>
+
+	<!-- header -->
+	<div id="header">
+		<a href="index.html"><img src="images/logo.png" alt="Bunn Café logo" width="80" height="80" /></a>
+		<h1>Bunn Café</h1>
+		<p>Saudi coffee and specialty coffee in Riyadh</p>
+	</div>
+
+	<!-- navigation menu -->
+	<div id="navbar">
+		<a href="index.html">Home</a>
+		<a href="menu.html">Menu</a>
+		<a href="order.html">Order Online</a>
+		<a href="about.html">About Us</a>
+		<a href="contact.html" class="active">Contact Us</a>
+	</div>
+	<div class="sadu"></div>
+
+	<!-- page title -->
+	<div class="banner">
+		<h2>Contact Us</h2>
+		<p>Send us your questions or your feedback.</p>
+	</div>
+
+	<div class="content">
+
+		<h2>Our Information</h2>
+		<p>Bunn Café<br />
+		Olaya Street, Al Olaya District<br />
+		Riyadh, Saudi Arabia</p>
+
+		<table>
+			<tr>
+				<th>Phone</th>
+				<td>011 234 5678</td>
+			</tr>
+			<tr>
+				<th>Email</th>
+				<td>hello@bunncafe.sa</td>
+			</tr>
+			<tr>
+				<th>Hours</th>
+				<td>Every day until 11:00 PM</td>
+			</tr>
+		</table>
+
+		<p><img src="images/map.jpg" alt="Map of Bunn Café location" width="560" height="350" /></p>
+		<p><a href="https://www.google.com/maps" target="_blank">Open Google Maps</a></p>
+
+		<h2>Send Us a Message</h2>
+
+		<!-- contact form -->
+		<form action="contact.html" method="post">
+			<p>
+				<label>Your name:<br />
+				<input type="text" id="contactName" name="contactName" size="35" maxlength="40" /></label>
+			</p>
+			<p>
+				<label>Email:<br />
+				<input type="text" id="email" name="email" size="35" maxlength="50" /></label>
+			</p>
+			<p>
+				<label>Subject:<br />
+				<select id="subject" name="subject">
+					<option>Choose a subject</option>
+					<option>General question</option>
+					<option>Feedback</option>
+					<option>Events and catering</option>
+				</select></label>
+			</p>
+			<p><b>How was your last visit?</b><br />
+				<input type="radio" name="rating" value="excellent" checked /> Excellent
+				<input type="radio" name="rating" value="good" /> Good
+				<input type="radio" name="rating" value="bad" /> Bad
+			</p>
+			<p>
+				<label>Message:<br />
+				<textarea id="userMessage" name="userMessage" rows="6" cols="50"></textarea></label>
+			</p>
+			<p>
+				<input type="checkbox" name="news" value="yes" /> Send me news about new drinks
+			</p>
+
+			<input type="button" value="Send Message" onclick="sendMessage()" />
+			<input type="reset" value="Clear" />
+		</form>
+
+		<!-- JavaScript writes the thank you message here -->
+		<div id="thanks"></div>
+	</div>
+
+	<!-- footer -->
+	<div class="sadu"></div>
+	<div id="footer">
+		<p>Bunn Café - Olaya Street, Riyadh - Phone: 011 234 5678</p>
+		<p>Follow us on <a href="https://www.instagram.com/" target="_blank">Instagram</a></p>
+		<p>CIS 201 Project - Abdullah Alhammad - 202420167</p>
+	</div>
+</body>
+</html>

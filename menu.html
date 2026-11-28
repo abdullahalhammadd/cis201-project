@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Bunn Café | Menu</title>
+	<link rel="stylesheet" type="text/css" href="style.css" />
+	<script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+	<noscript>Please turn on JavaScript to use this website.</noscript>
+
+	<!-- header -->
+	<div id="header">
+		<a href="index.html"><img src="images/logo.png" alt="Bunn Café logo" width="80" height="80" /></a>
+		<h1>Bunn Café</h1>
+		<p>Saudi coffee and specialty coffee in Riyadh</p>
+	</div>
+
+	<!-- navigation menu -->
+	<div id="navbar">
+		<a href="index.html">Home</a>
+		<a href="menu.html" class="active">Menu</a>
+		<a href="order.html">Order Online</a>
+		<a href="about.html">About Us</a>
+		<a href="contact.html">Contact Us</a>
+	</div>
+	<div class="sadu"></div>
+
+	<!-- page title -->
+	<div class="banner">
+		<h2>Our Menu</h2>
+		<p>Hot drinks, cold drinks and desserts. All prices are in Saudi Riyal (SR).</p>
+	</div>
+
+	<div class="content">
+
+		<!-- links to places in this page -->
+		<p class="center">Go to:
+			<a href="#hot">Hot Drinks</a> |
+			<a href="#cold">Cold Drinks</a> |
+			<a href="#desserts">Desserts</a>
+		</p>
+
+		<table id="hot">
+			<caption>Hot Drinks</caption>
+			<thead>
+				<tr>
+					<th rowspan="2">Drink</th>
+					<th rowspan="2">Description</th>
+					<th colspan="2">Price (SR)</th>
+				</tr>
+				<tr>
+					<th>Small</th>
+					<th>Large</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td><b>Saudi Coffee</b></td>
+					<td>Light coffee with cardamom and saffron, served with dates</td>
+					<td class="price">12</td>
+					<td class="price">15</td>
+				</tr>
+				<tr>
+					<td><b>Espresso</b></td>
+					<td>Two shots of our coffee</td>
+					<td class="price">10</td>
+					<td class="price">13</td>
+				</tr>
+				<tr>
+					<td><b>Cappuccino</b></td>
+					<td>Espresso with hot milk and foam</td>
+					<td class="price">15</td>
+					<td class="price">18</td>
+				</tr>
+				<tr>
+					<td><b>Spanish Latte</b></td>
+					<td>Espresso with milk and sweet condensed milk</td>
+					<td class="price">17</td>
+					<td class="price">20</td>
+				</tr>
+				<tr>
+					<td><b>Pour-over V60</b></td>
+					<td>Coffee made slowly by hand</td>
+					<td class="price">22</td>
+					<td class="price">25</td>
+				</tr>
+				<tr>
+					<td><b>Karak Tea</b></td>
+					<td>Black tea with milk, cardamom and saffron</td>
+					<td class="price">9</td>
+					<td class="price">12</td>
+				</tr>
+			</tbody>
+			<tfoot>
+				<tr>
+					<td colspan="4">Large size is 3 SR more. 15% VAT is added when you order.</td>
+				</tr>
+			</tfoot>
+		</table>
+
+		<table id="cold">
+			<caption>Cold Drinks</caption>
+			<thead>
+				<tr>
+					<th rowspan="2">Drink</th>
+					<th rowspan="2">Description</th>
+					<th colspan="2">Price (SR)</th>
+				</tr>
+				<tr>
+					<th>Small</th>
+					<th>Large</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td><b>Iced Latte</b></td>
+					<td>Espresso with cold milk and ice</td>
+					<td class="price">18</td>
+					<td class="price">21</td>
+				</tr>
+				<tr>
+					<td><b>Cold Brew</b></td>
+					<td>Coffee made with cold water for 18 hours</td>
+					<td class="price">18</td>
+					<td class="price">21</td>
+				</tr>
+				<tr>
+					<td><b>Mint Lemonade</b></td>
+					<td>Fresh lemon and mint with ice</td>
+					<td class="price">14</td>
+					<td class="price">17</td>
+				</tr>
+			</tbody>
+		</table>
+
+		<table id="desserts">
+			<caption>Desserts</caption>
+			<thead>
+				<tr>
+					<th>Dessert</th>
+					<th>Description</th>
+					<th>Price (SR)</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td><b>Date Cake</b></td>
+					<td>Soft cake with dates and caramel sauce</td>
+					<td class="price">16</td>
+				</tr>
+				<tr>
+					<td><b>Butter Croissant</b></td>
+					<td>Baked fresh every morning</td>
+					<td class="price">9</td>
+				</tr>
+				<tr>
+					<td><b>Kunafa Cheesecake</b></td>
+					<td>Cheesecake on kunafa with pistachio</td>
+					<td class="price">22</td>
+				</tr>
+				<tr>
+					<td><b>Luqaimat</b></td>
+					<td>Eight small sweet balls with date syrup</td>
+					<td class="price">14</td>
+				</tr>
+			</tbody>
+		</table>
+
+		<!-- the allergy information is shown here by JavaScript -->
+		<button id="allergyButton" onclick="showAllergy()">Show allergy information</button>
+		<div id="allergy"></div>
+
+		<h2>Some of Our Favourites</h2>
+		<table class="features">
+			<tr>
+				<td>
+					<img src="images/latte.jpg" alt="Spanish Latte" width="280" height="210" />
+					<h3>Spanish Latte</h3>
+				</td>
+				<td>
+					<img src="images/iced-latte.jpg" alt="Iced Latte" width="280" height="210" />
+					<h3>Iced Latte</h3>
+				</td>
+				<td>
+					<img src="images/croissant.jpg" alt="Butter Croissant" width="280" height="210" />
+					<h3>Butter Croissant</h3>
+				</td>
+			</tr>
+		</table>
+
+		<p class="center"><a href="order.html">Order online now</a></p>
+	</div>
+
+	<!-- footer -->
+	<div class="sadu"></div>
+	<div id="footer">
+		<p>Bunn Café - Olaya Street, Riyadh - Phone: 011 234 5678</p>
+		<p>Follow us on <a href="https://www.instagram.com/" target="_blank">Instagram</a></p>
+		<p>CIS 201 Project - Abdullah Alhammad - 202420167</p>
+	</div>
+</body>
+</html>

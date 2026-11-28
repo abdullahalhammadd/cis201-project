@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Bunn Café | Home</title>
+	<link rel="stylesheet" type="text/css" href="style.css" />
+	<script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+	<noscript>Please turn on JavaScript to use this website.</noscript>
+
+	<!-- header -->
+	<div id="header">
+		<a href="index.html"><img src="images/logo.png" alt="Bunn Café logo" width="80" height="80" /></a>
+		<h1>Bunn Café</h1>
+		<p>Saudi coffee and specialty coffee in Riyadh</p>
+	</div>
+
+	<!-- navigation menu -->
+	<div id="navbar">
+		<a href="index.html" class="active">Home</a>
+		<a href="menu.html">Menu</a>
+		<a href="order.html">Order Online</a>
+		<a href="about.html">About Us</a>
+		<a href="contact.html">Contact Us</a>
+	</div>
+	<div class="sadu"></div>
+
+	<!-- welcome section -->
+	<div id="welcome">
+		<h2 id="welcomeTitle">Welcome to Bunn Café</h2>
+		<p>Fresh Saudi coffee with cardamom and saffron, specialty coffee made by hand, and sweet dates on the side.</p>
+		<button onclick="sayHello()">Click here for a welcome message</button>
+	</div>
+
+	<div class="content">
+
+		<div class="box">
+			<p><b>Today is:</b> <span id="today"></span></p>
+			<p id="monthDrink"></p>
+		</div>
+
+		<h2 class="center">Why Visit Us?</h2>
+		<p class="center">Three things we love at Bunn Café.</p>
+
+		<!-- table with 3 pictures -->
+		<table class="features">
+			<tr>
+				<td>
+					<img src="images/arabic-coffee.jpg" alt="Saudi coffee pot with cups and dates" width="280" height="210" />
+					<h3>Saudi Coffee</h3>
+					<p>Light coffee with cardamom and saffron, made in a <em>dallah</em> and served with dates.</p>
+				</td>
+				<td>
+					<img src="images/pour-over.jpg" alt="Pour-over coffee" width="280" height="210" />
+					<h3>Specialty Coffee</h3>
+					<p>Coffee beans from Ethiopia, Colombia and Jazan, made as espresso, V60 or cold brew.</p>
+				</td>
+				<td>
+					<img src="images/date-cake.jpg" alt="A piece of date cake" width="280" height="210" />
+					<h3>Fresh Desserts</h3>
+					<p>Date cake, croissants and luqaimat, baked every morning in our kitchen.</p>
+				</td>
+			</tr>
+		</table>
+
+		<h2>Can't Decide What to Drink?</h2>
+		<p>Press the button and we will choose a drink for you.</p>
+		<button onclick="randomDrink()">Choose a drink for me</button>
+		<div id="randomResult"></div>
+
+		<!-- opening hours table -->
+		<h2>Opening Hours</h2>
+		<table>
+			<thead>
+				<tr>
+					<th>Day</th>
+					<th>Hours</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>Sunday</td>
+					<td rowspan="5">7:00 AM - 11:00 PM</td>
+				</tr>
+				<tr>
+					<td>Monday</td>
+				</tr>
+				<tr>
+					<td>Tuesday</td>
+				</tr>
+				<tr>
+					<td>Wednesday</td>
+				</tr>
+				<tr>
+					<td>Thursday</td>
+				</tr>
+				<tr>
+					<td>Friday</td>
+					<td>2:00 PM - 11:00 PM</td>
+				</tr>
+				<tr>
+					<td>Saturday</td>
+					<td>8:00 AM - 11:00 PM</td>
+				</tr>
+			</tbody>
+		</table>
+
+		<p class="center"><a href="order.html">Order your coffee online</a></p>
+	</div>
+
+	<!-- footer -->
+	<div class="sadu"></div>
+	<div id="footer">
+		<p>Bunn Café - Olaya Street, Riyadh - Phone: 011 234 5678</p>
+		<p>Follow us on <a href="https://www.instagram.com/" target="_blank">Instagram</a></p>
+		<p>CIS 201 Project - Abdullah Alhammad - 202420167</p>
+	</div>
+
+	<!-- this script runs when the page opens -->
+	<script type="text/javascript">
+		showDate();
+		showMonthDrink();
+	</script>
+</body>
+</html>
