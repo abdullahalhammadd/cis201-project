@@ -1,17 +1,13 @@
-// Bunn Cafe - JavaScript file
-// CIS 201 Project - Abdullah Alhammad - 202420167
-// all the functions of the website are in this file
 
 
-// ========== Home page ==========
 
-// 1. show the date and time of today
+
 function showDate() {
 	document.getElementById("today").innerHTML = Date();
 }
 
 
-// 2. drink of the month
+
 var monthNames = ["January", "February", "March", "April", "May", "June",
 	"July", "August", "September", "October", "November", "December"];
 
@@ -25,12 +21,12 @@ function showMonthDrink() {
 }
 
 
-// 3. welcome message with the name of the user
+
 function sayHello() {
 	var name = prompt("What is your name?", "");
 
 	if (name == null) {
-		// the user pressed Cancel
+		
 		alert("Welcome to Bunn Café!");
 	} else if (name == "") {
 		alert("You did not write your name, but you are welcome!");
@@ -40,14 +36,13 @@ function sayHello() {
 }
 
 
-// 4. choose a random drink for the user
+
 var drinkNames = ["Saudi Coffee", "Spanish Latte", "Iced Latte", "Pour-over V60", "Karak Tea"];
 var drinkPictures = ["images/arabic-coffee.jpg", "images/latte.jpg", "images/iced-latte.jpg",
 	"images/pour-over.jpg", "images/karak-tea.jpg"];
 
 function randomDrink() {
-	// Math.random() gives a number from 0 to 0.99
-	// we multiply by 5 because we have 5 drinks, and Math.floor() removes the decimals
+	
 	var number = Math.floor(Math.random() * 5);
 
 	document.getElementById("randomResult").innerHTML = "<h3>Try our " + drinkNames[number] + "!</h3>" +
@@ -55,9 +50,7 @@ function randomDrink() {
 }
 
 
-// ========== Menu page ==========
 
-// 5. show and hide the allergy information
 var allergyShown = false;
 
 function showAllergy() {
@@ -81,9 +74,7 @@ function showAllergy() {
 }
 
 
-// ========== About page ==========
 
-// 6. change the text size of the story
 var textSize = 16;
 
 function biggerText() {
@@ -101,9 +92,7 @@ function smallerText() {
 }
 
 
-// ========== Order page ==========
 
-// prices of the drinks and the desserts (objects)
 var drinkPrices = {
 	"Saudi Coffee": 12,
 	"Espresso": 10,
@@ -125,7 +114,7 @@ var dessertPrices = {
 };
 
 
-// 7. calculate the total price of the order
+
 function calculateTotal() {
 	var drink = document.getElementById("drink").value;
 	var size = document.getElementById("size").value;
@@ -138,15 +127,15 @@ function calculateTotal() {
 		return 0;
 	}
 
-	// price of one drink
+	
 	var price = drinkPrices[drink];
 
-	// large size is 3 SR more
+
 	if (size == "Large") {
 		price = price + 3;
 	}
 
-	// add the price of the extra
+
 	switch (extra) {
 		case "Extra shot":
 			price = price + 3;
@@ -165,12 +154,11 @@ function calculateTotal() {
 	var dessertPrice = dessertPrices[dessert];
 	var subtotal = drinksTotal + dessertPrice;
 
-	// VAT is 15%
-	// we multiply by 100 then divide by 100 so we keep only 2 numbers after the point
+	
 	var vat = Math.round(subtotal * 0.15 * 100) / 100;
 	var total = Math.round((subtotal + vat) * 100) / 100;
 
-	// show the summary in a table
+
 	document.getElementById("summary").innerHTML = "<table>" +
 		"<caption>Order Summary</caption>" +
 		"<tr><td>" + quantity + " x " + drink + " (" + size + ", " + extra + ")</td><td class='price'>" + drinksTotal + " SR</td></tr>" +
@@ -184,7 +172,7 @@ function calculateTotal() {
 }
 
 
-// 8. place the order (check the form first)
+
 function placeOrder() {
 	var name = document.getElementById("name").value;
 	var phone = document.getElementById("phone").value;
@@ -213,9 +201,7 @@ function placeOrder() {
 }
 
 
-// ========== Contact page ==========
 
-// 9. send a message (check the form first)
 function sendMessage() {
 	var name = document.getElementById("contactName").value;
 	var email = document.getElementById("email").value;
